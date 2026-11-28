@@ -55,6 +55,33 @@ The Random Forest classifier achieved:
 | ROC-AUC | 0.892 |
 
 The selected classification threshold was 0.426.
+### Baseline comparison (Sylhet, test 2022-2025, 1-day lead)
+
+| Method | F1 | Precision | Recall | ROC-AUC |
+|---|---|---|---|---|
+| Persistence (rain today >= 20 mm) | 0.584 | 0.584 | 0.584 | 0.874 |
+| Rule: 3-day rain sum >= 40 mm | 0.561 | 0.463 | 0.713 | 0.851 |
+| Climatology (monthly heavy-rain rate) | 0.556 | 0.449 | 0.729 | 0.823 |
+| Logistic Regression (tuned) | 0.579 | 0.646 | 0.525 | 0.897 |
+| Random Forest (tuned) | 0.633 | 0.558 | 0.733 | 0.892 |
+
+The Random Forest achieved a modestly higher F1 than persistence. Paired 30-day block bootstrap gave a difference of 0.049 (95% CI: 0.026–0.075). A monthly-climatology baseline reached F1 0.556, indicating that seasonality contributes substantially to predictive skill. ROC-AUC differences between the learned models and persistence were relatively small.
+
+### Generalization across Bangladeshi cities
+
+| City | Heavy-rain rate | RF F1 | Persistence F1 | RF ROC-AUC |
+|---|---:|---:|---:|---:|
+| Sylhet | 0.208 | 0.633 | 0.584 | 0.892 |
+| Dhaka | 0.058 | 0.395 | 0.435 | 0.878 |
+| Chattogram | 0.073 | 0.519 | 0.500 | 0.917 |
+| Rajshahi | 0.049 | 0.336 | 0.296 | 0.870 |
+| Rangpur | 0.121 | 0.562 | 0.494 | 0.910 |
+
+RF outperformed persistence in F1 in four of five cities, with small margins in some cases, while persistence performed better in Dhaka.
+
+### Explainability (SHAP)
+
+SHAP analysis on 500 random test days showed that previous-day rainfall, cloud cover, humidity and wind speed increased predicted heavy-rainfall risk, while higher pressure and maximum temperature generally reduced it. Seasonality also influenced predictions. SHAP explains model behaviour, not physical causation.
 
 ## Limitations
 
