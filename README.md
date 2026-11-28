@@ -89,6 +89,10 @@ SHAP analysis on 500 random test days showed that previous-day rainfall, cloud c
 - ERA5 reanalysis data may differ from local station observations.
 - The model predicts heavy rainfall, not floods or flood damage.
 - Performance may vary across seasons and years.
+- Generalization was tested on four other Bangladeshi cities using the same reanalysis source; no station observations were used.
+- Thresholds are location-specific.
+- Bootstrap intervals resample test days for a fixed trained model; they do not capture training-set variability or other time periods.
+- The improvement over simple baselines is modest; much of the predictive skill comes from seasonality.
 
 ## Tools and Technologies
 
