@@ -1,0 +1,6 @@
+city,test_heavy_rate,RF_F1,RF_recall,RF_AUC,Persistence_F1
+Sylhet,0.208,0.633,0.733,0.892,0.584
+Dhaka,0.058,0.395,0.529,0.878,0.435
+Chattogram,0.073,0.519,0.66,0.917,0.5
+Rajshahi,0.049,0.336,0.324,0.87,0.296
+Rangpur,0.121,0.562,0.562,0.91,0.494

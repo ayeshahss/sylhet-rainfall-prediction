@@ -1,0 +1,6 @@
+city,Sylhet_model_F1,Sylhet_model_AUC
+Sylhet,0.633,0.892
+Dhaka,0.331,0.874
+Chattogram,0.442,0.905
+Rajshahi,0.315,0.859
+Rangpur,0.546,0.905

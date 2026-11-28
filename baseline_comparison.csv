@@ -1,0 +1,6 @@
+method,F1,precision,recall,ROC_AUC
+Persistence (rain today >= 20mm),0.584,0.584,0.584,0.874
+Rule: 3-day rain sum >= 40mm,0.561,0.463,0.713,0.851
+Climatology (monthly rate),0.556,0.449,0.729,0.823
+Logistic Regression (tuned),0.579,0.646,0.525,0.897
+Random Forest (tuned),0.633,0.558,0.733,0.892
